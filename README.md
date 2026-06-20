@@ -1,114 +1,128 @@
-** Government Scheme Finder**
+**Government Scheme Finder**
 
-A full-stack web application that helps citizens discover, check eligibility, save, and apply for government welfare schemes through a user-friendly platform.
+A modern web application that helps citizens discover government welfare schemes, check eligibility, save schemes, manage applications, and receive AI-powered assistance—all in one place.
 
-🌐 Live Demo
+🔗 Live Demo: https://govt-scheme-finder.onrender.com
 
-Demo: https://govt-scheme-finder.onrender.com
+## 📖 Overview
 
-📌 Project Overview
+Government Scheme Finder is a centralized platform designed to simplify access to government welfare programs. Users can explore available schemes, verify eligibility, save relevant schemes, upload documents, track applications, and receive intelligent recommendations through an AI assistant.
 
-Government Scheme Finder is designed to simplify access to government welfare programs by providing a centralized platform where users can:
+The goal of this project is to bridge the gap between citizens and government benefits by making scheme information easily accessible and user-friendly.
 
-Search and explore government schemes
-Check eligibility based on personal details
-Save favorite schemes
-Track application progress
-Manage important documents
-Get AI-powered assistance
-Upgrade to premium features for enhanced experience
+## ✨ Features
 
-The platform aims to bridge the gap between citizens and government welfare initiatives by making information easily accessible and understandable.
+### 👤 User Authentication
 
-🚀 Features
+* User Registration
+* Secure Login & Logout
+* Password Encryption
+* Session Management
 
-👤 User Authentication
-User Registration
-Secure Login & Logout
-Password Encryption using Bcrypt
-Session Management
+### 🔍 Scheme Discovery
 
-📋 Scheme Discovery
-Browse Government Schemes
-Detailed Scheme Information
-Category-Based Filtering
-State-Specific Schemes
+* Browse Government Schemes
+* Search and Filter Schemes
+* View Detailed Scheme Information
+* State-Based Scheme Exploration
 
-✅ Eligibility Checker
-Personalized Eligibility Assessment
-Instant Eligibility Results
-User Profile Based Recommendations
+### ✅ Eligibility Checker
 
-❤️ Saved Schemes
-Save Favorite Schemes
-Access Saved Schemes Anytime
-Easy Scheme Management
+* Personalized Eligibility Assessment
+* Instant Eligibility Results
+* User-Specific Recommendations
 
-📝 Application Management
-Apply for Eligible Schemes
-Track Application Status
-View Application History
-Progress Tracking Dashboard
+### ❤️ Saved Schemes
 
-🤖 AI Assistant
-AI-Powered Government Scheme Guidance
-User Query Resolution
-Personalized Recommendations
+* Save Favorite Schemes
+* Access Saved Schemes Anytime
+* Manage Scheme Collections
 
-📂 Document Vault
-Secure Document Storage
-Upload Important Documents
-Manage User Documents
+### 📝 Application Tracking
 
-💎 Premium Membership
-Razorpay Payment Integration
-Premium User Features
-Subscription Upgrade System
+* Apply for Eligible Schemes
+* Track Application Progress
+* View Application History
+* Monitor Application Status
 
-📊 Dashboard
-User Profile Overview
-Application Statistics
-Saved Schemes Overview
-Progress Monitoring
+### 🤖 AI Assistant
 
-🛠️ Tech Stack
+* AI-Powered Guidance
+* Scheme Recommendations
+* User Query Resolution
 
-Frontend
-HTML5
-CSS3
-JavaScript
-Bootstrap
-Jinja2 Templates
-Backend
-Python
-Flask
-Database
-MongoDB
-Authentication & Security
-Flask-Login
-Flask-Bcrypt
-Payments
-Razorpay
-AI Integration
-Google Gemini AI
-Deployment
-Render
+### 📂 Document Vault
 
-📁 Project Structure
+* Upload Important Documents
+* Secure Document Storage
+* Easy Document Management
 
-govscheme/
+### 💎 Premium Membership
+
+* Razorpay Payment Integration
+* Premium User Benefits
+* Subscription Management
+
+### 📊 Dashboard
+
+* User Profile Summary
+* Saved Schemes Overview
+* Application Statistics
+* Activity Monitoring
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* HTML5
+* CSS3
+* JavaScript
+* Bootstrap
+* Jinja2 Templates
+
+### Backend
+
+* Python
+* Flask
+
+### Database
+
+* MongoDB
+
+### Authentication & Security
+
+* Flask-Login
+* Flask-Bcrypt
+
+### Payment Gateway
+
+* Razorpay
+
+### AI Integration
+
+* Google Gemini AI
+
+### Deployment
+
+* Render
+
+## 📂 Project Structure
+
+```bash
+Government-Scheme-Finder/
 │
 ├── app.py
 ├── run.py
 ├── requirements.txt
 ├── render.yaml
-├── procfile
+├── Procfile
 │
 ├── templates/
 │   ├── index.html
 │   ├── dashboard.html
 │   ├── schemes.html
-│   ├── scheme_detail.html
 │   ├── eligibility.html
 │   ├── ai_assistant.html
 │   ├── document_vault.html
@@ -117,30 +131,57 @@ govscheme/
 ├── static/
 │   ├── css/
 │   ├── js/
+│   └── images/
 │
 ├── scrapers/
 │   └── scheme_scraper.py
 │
-└── SETUP_GUIDE.md
+└── README.md
+```
 
-⚙️ Installation
+---
 
-1️⃣ Clone Repository
+## 🚀 Installation & Setup
+
+### 1. Clone the Repository
+
+```bash
 git clone https://github.com/your-username/government-scheme-finder.git
+
 cd government-scheme-finder
-2️⃣ Create Virtual Environment
+```
+
+### 2. Create a Virtual Environment
+
+```bash
 python -m venv venv
-Activate Environment
-Windows
+```
+
+### 3. Activate the Environment
+
+**Windows**
+
+```bash
 venv\Scripts\activate
-Linux / Mac
+```
+
+**Mac/Linux**
+
+```bash
 source venv/bin/activate
-3️⃣ Install Dependencies
+```
+
+### 4. Install Dependencies
+
+```bash
 pip install -r requirements.txt
-4️⃣ Configure Environment Variables
+```
 
-Create a .env file in the project root:
+### 5. Configure Environment Variables
 
+Create a `.env` file in the project root directory.
+
+```env
 SECRET_KEY=your_secret_key
 
 MONGO_URI=your_mongodb_connection_string
@@ -150,14 +191,29 @@ RAZORPAY_KEY_ID=your_razorpay_key
 RAZORPAY_KEY_SECRET=your_razorpay_secret
 
 GEMINI_API_KEY=your_gemini_api_key
-5️⃣ Run Application
+```
+
+### 6. Run the Application
+
+```bash
 python run.py
+```
 
 or
 
+```bash
 python app.py
+```
 
-Application will run at:
+Application URL:
 
 http://localhost:5000
 
+## 🌐 Live Application
+
+Visit the deployed application:
+
+https://govt-scheme-finder.onrender.com
+---
+
+⭐ If you found this project useful, consider giving it a star on GitHub!
